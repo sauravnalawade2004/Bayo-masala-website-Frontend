@@ -1,0 +1,27 @@
+:root {
+  --page-top-spacing: 86px; /* Controls vertical space between Navbar and first section */
+  --page-horizontal-padding: 20px;
+}
+
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.layout-content {
+  padding-top: var(--page-top-spacing);
+  flex: 1 0 auto;
+  background: transparent;
+}
+
+/* keep the centralized app container sizing consistent */
+.app {
+  width: 80%;
+  margin: 0 auto;
+  padding: 0 var(--page-horizontal-padding);
+}
+
+@media (max-width: 768px) {
+  .app { width: 100%; padding: 0 15px; }
+}
